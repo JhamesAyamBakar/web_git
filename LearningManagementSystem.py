@@ -5,7 +5,8 @@ class LearningManagementSystem:
 
     #### Silahkan coba tambahkan method lainnya sesuai kebutuhan ####
     # 1. Method remove_student
-
+    def remove_student(self):
+        pass
     # 2. Method untuk remove_course
 
     # 3. Method untuk add_teacher
