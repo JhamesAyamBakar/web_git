@@ -8,5 +8,6 @@ class LearningManagementSystem:
     def remove_student(self):
         pass
     # 2. Method untuk remove_course
-
+    def remove_course(self):
+        pass
     # 3. Method untuk add_teacher
